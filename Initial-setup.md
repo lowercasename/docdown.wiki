@@ -42,9 +42,9 @@ CSL (Citation Style Language) files contain rules to convert raw bibliographical
 
 As with CSL files, DocDown comes with a couple of inbuilt straightforward reference .docx styles, which control how the Word document output looks. You can also create your own: check out the guide in the [Pandoc manual](https://pandoc.org/MANUAL.html) (search for 'reference docx').
 
-### Pandoc and Pandoc-citeproc (optional)
+### Pandoc (optional)
 
-If you need your own binaries of Pandoc and Pandoc-citeproc, you can install them for most operating systems: follow the [Pandoc installation guide](https://pandoc.org/installing.html). DocDown will use its own bundled ones by default.
+If you need your own binary of Pandoc, you can install it for most operating systems: follow the [Pandoc installation guide](https://pandoc.org/installing.html). DocDown will use its own bundled one by default.
 
 ### You're done!
 
