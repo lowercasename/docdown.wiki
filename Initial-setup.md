@@ -19,7 +19,7 @@ Zotero comes bundled with some default variants of the following, but custom ver
 
 And even more optionally:
 
-- Your own locally installed versions of Pandoc and Pandoc-citeproc, although DocDown comes bundled with binaries of both so you'll only need them if you have a specific use case in mind.
+- Your own locally installed version of Pandoc (at least version 2.18), although DocDown comes bundled with a Pandoc binary so you'll only need this if you have a specific use case in mind.
 
 Follow this guide to get your system configured.
 
@@ -27,7 +27,7 @@ Follow this guide to get your system configured.
 
 1. Install [Zotero standalone](https://www.zotero.org/download/) for your computer (not just the browser plugin). Use it to store papers and other media you're planning to reference.
 2. Install [Zotero Better BibTeX](https://github.com/retorquere/zotero-better-bibtex), a plugin for Zotero which allows you to pin a unique citation key to every document in your Zotero library, export your Zotero library into a variety of useful formats, and keep those exported databases automatically updated. And those aren't even its only features! ❤️ 
-3. Once Better BibTeX is installed, head to the **File** menu in Zotero and click **Export Library**. You are about to create an auto-updating list of all the citation keys in your Zotero library! For Format, select **'BetterBibTeX JSON'**. Don't tick any of the other boxes apart from **'Keep updated'**. Select where to save this file - I keep mine in my Dropbox.
+3. Once Better BibTeX is installed, head to the **File** menu in Zotero and click **Export Library**. You are about to create an auto-updating list of all the citation keys in your Zotero library! For Format, select **'BetterBibTeX JSON'**. Don't tick any of the other boxes apart from **'Keep updated'**. Select where to save this file - I keep mine in my Nextcloud.
 4. Now go to **Edit > Preferences > Better BibTeX**. Go to the **Automatic Export** tab. You should see your newly exported library. I changed the **Automatic export** option here to **On change**, which means it'll update my library as soon as I change or add anything to Zotero, but you can keep yours however you want. Another useful setting you may want to look at here is **Citation keys > Citation key format**, which controls how your keys look (I use '[auth:lower][year]', which results in, for example, 'bong2013' to refer to Bong Joon-ho's 2013 film _Snowpiercer_).
 
 ### Cite while you type (optional)
