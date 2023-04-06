@@ -1,5 +1,3 @@
-# Live Citations mode
-
 Live citations mode is newly introduced in DocDown version 0.6. It harnesses the amazing [live citations functionality of BetterBibTeX](https://retorque.re/zotero-better-bibtex/exporting/pandoc/#from-markdown-to-zotero-live-citations). It exports your Markdown document into a Word document with citation keys converted into Word-compatible live citations which are linked to your Zotero library. These can then be managed and synced through the Zotero plugin for Word.
 
 ## Setup
