@@ -40,6 +40,10 @@ If you are planning to use plain text mode, you need to also do the following:
 3. Once Better BibTeX is installed, head to the **File** menu in Zotero and click **Export Library**. You are about to create an auto-updating list of all the citation keys in your Zotero library! For Format, select **'Better CSL JSON'**. Don't tick any of the other boxes apart from **'Keep updated'**. Select where to save this file - I keep mine in my Nextcloud.
 4. Now go to **Edit > Preferences > Better BibTeX**. Go to the **Automatic Export** tab. You should see your newly exported library. I changed the **Automatic export** option here to **On change**, which means it'll update my library as soon as I change or add anything to Zotero, but you can keep yours however you want. Another useful setting you may want to look at here is **Citation keys > Citation key format**, which controls how your keys look (I use '[auth:lower][year]', which results in, for example, 'bong2013' to refer to Bong Joon-ho's 2013 film _Snowpiercer_).
 
+### Live citations mode
+
+For further setup and usage information on live citations mode, see the [[dedicated page|Live Citations mode]].
+
 ### Cite while you type (optional)
 
 Better BibTeX comes with a powerful feature called cite-as-you-type, which pops up a quick-search bar to allow you to find a document in your Zotero library and add the citekey straight to your text editor of choice. There are a variety of cite-as-you-type implementations; I detail a setup on macOS using a tool called [zotpick-applescript](https://github.com/davepwsmith/zotpick-applescript) in this [blog post](https://raphaelkabo.com/blog/markdown-to-word/), steps 6-9. For other implementations, including for Linux, which I now use, check [this page in the Better BibTeX documentation](https://retorque.re/zotero-better-bibtex/citing/cayw/).
